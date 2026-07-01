@@ -1,5 +1,11 @@
 # Test Ecommerce Section
 
+## Preview
+
+- Live demo: https://1n-dex.github.io/Job/
+- Desktop screenshot: [screenshots/result-desktop.png](screenshots/result-desktop.png)
+- Mobile screenshot: [screenshots/result-mobile.png](screenshots/result-mobile.png)
+
 Статический блок каталога для интернет-магазина городских сумок и рюкзаков премиум-сегмента. Проект собран на чистом HTML и CSS без JavaScript, UI-kit, Bootstrap, Tailwind, React и готовых библиотек.
 
 ## Что сделано
