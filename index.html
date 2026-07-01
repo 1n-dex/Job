@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог городских сумок</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="catalog" aria-labelledby="catalog-title">
+      <div class="catalog__inner">
+        <div class="catalog__header">
+          <div class="catalog__copy">
+            <p class="catalog__label">New collection</p>
+            <h2 class="catalog__title" id="catalog-title">Городские сумки для ритма большого дня</h2>
+            <p class="catalog__lead">
+              Лаконичные рюкзаки, тоуты и слинги из плотных материалов для офиса,
+              поездок и длинных маршрутов по городу.
+            </p>
+          </div>
+
+          <nav class="catalog-filter" aria-label="Категории каталога">
+            <button class="catalog-filter__item is-active" type="button">Все</button>
+            <button class="catalog-filter__item" type="button">Рюкзаки</button>
+            <button class="catalog-filter__item" type="button">Сумки</button>
+            <button class="catalog-filter__item" type="button">Для ноутбука</button>
+          </nav>
+        </div>
+
+        <div class="catalog__grid">
+          <article class="product-card tone-graphite">
+            <figure class="product-card__media">
+              <span class="product-card__badge">New</span>
+              <button class="product-card__favorite" type="button" aria-label="Добавить Nord Fold Backpack в избранное">&hearts;</button>
+              <img class="product-card__image product-card__image--backpack" src="assets/nord-fold-backpack.jpg" srcset="assets/nord-fold-backpack-1200.jpg 1200w, assets/nord-fold-backpack.jpg 1254w" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 25vw" alt="Черный городской рюкзак Nord Fold Backpack" width="1254" height="1254" loading="eager" decoding="async">
+            </figure>
+            <div class="product-card__body">
+              <div>
+                <h3>Nord Fold Backpack</h3>
+                <p>Рюкзак 23 л с мягким отделением для ноутбука и скрытым карманом.</p>
+              </div>
+              <div class="product-card__footer">
+                <span class="product-card__price">32 900 ₽</span>
+                <button class="product-card__button" type="button">В корзину</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card tone-sand">
+            <figure class="product-card__media">
+              <span class="product-card__badge">Bestseller</span>
+              <button class="product-card__favorite" type="button" aria-label="Добавить Linea Tote в избранное">&hearts;</button>
+              <img class="product-card__image product-card__image--tote" src="assets/linea-tote.jpg" srcset="assets/linea-tote-1200.jpg 1200w, assets/linea-tote.jpg 1254w" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 25vw" alt="Бежевый структурный тоут Linea Tote" width="1254" height="1254" loading="lazy" decoding="async">
+            </figure>
+            <div class="product-card__body">
+              <div>
+                <h3>Linea Tote</h3>
+                <p>Структурный тоут из матовой эко-кожи для документов и планшета.</p>
+              </div>
+              <div class="product-card__footer">
+                <span class="product-card__price">27 400 ₽</span>
+                <button class="product-card__button" type="button">В корзину</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card tone-olive">
+            <figure class="product-card__media">
+              <span class="product-card__badge">Limited</span>
+              <button class="product-card__favorite" type="button" aria-label="Добавить Metro Sling в избранное">&hearts;</button>
+              <img class="product-card__image product-card__image--sling" src="assets/metro-sling.jpg" srcset="assets/metro-sling-1200.jpg 1200w, assets/metro-sling.jpg 1254w" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 25vw" alt="Оливковая слинг-сумка Metro Sling" width="1254" height="1254" loading="lazy" decoding="async">
+            </figure>
+            <div class="product-card__body">
+              <div>
+                <h3>Metro Sling</h3>
+                <p>Компактная слинг-сумка для телефона, ключей, карт и наушников.</p>
+              </div>
+              <div class="product-card__footer">
+                <span class="product-card__price">16 800 ₽</span>
+                <button class="product-card__button" type="button">В корзину</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card tone-ink">
+            <figure class="product-card__media">
+              <span class="product-card__badge">-15%</span>
+              <button class="product-card__favorite" type="button" aria-label="Добавить Atlas Pro 15 в избранное">&hearts;</button>
+              <img class="product-card__image product-card__image--brief" src="assets/atlas-pro-15.jpg" srcset="assets/atlas-pro-15-1200.jpg 1200w, assets/atlas-pro-15.jpg 1254w" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 25vw" alt="Темная сумка для ноутбука Atlas Pro 15" width="1254" height="1254" loading="lazy" decoding="async">
+            </figure>
+            <div class="product-card__body">
+              <div>
+                <h3>Atlas Pro 15</h3>
+                <p>Плоская сумка для ноутбука 15 дюймов с плотной защитной стенкой.</p>
+              </div>
+              <div class="product-card__footer">
+                <span class="product-card__price">24 600 ₽</span>
+                <button class="product-card__button" type="button">В корзину</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card tone-charcoal">
+            <figure class="product-card__media">
+              <span class="product-card__badge">New</span>
+              <button class="product-card__favorite" type="button" aria-label="Добавить Oslo Rolltop в избранное">&hearts;</button>
+              <img class="product-card__image product-card__image--rolltop" src="assets/oslo-rolltop.jpg" srcset="assets/oslo-rolltop-1200.jpg 1200w, assets/oslo-rolltop.jpg 1254w" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 25vw" alt="Серый водоотталкивающий рюкзак Oslo Rolltop" width="1254" height="1254" loading="lazy" decoding="async">
+            </figure>
+            <div class="product-card__body">
+              <div>
+                <h3>Oslo Rolltop</h3>
+                <p>Водоотталкивающий роллтоп с плотной спинкой и магнитной застежкой.</p>
+              </div>
+              <div class="product-card__footer">
+                <span class="product-card__price">34 200 ₽</span>
+                <button class="product-card__button" type="button">В корзину</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card tone-clay">
+            <figure class="product-card__media">
+              <span class="product-card__badge">Limited</span>
+              <button class="product-card__favorite" type="button" aria-label="Добавить Dusk Mini в избранное">&hearts;</button>
+              <img class="product-card__image product-card__image--mini" src="assets/dusk-mini.jpg" srcset="assets/dusk-mini-1200.jpg 1200w, assets/dusk-mini.jpg 1254w" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 25vw" alt="Коричневая мини-сумка через плечо Dusk Mini" width="1254" height="1254" loading="lazy" decoding="async">
+            </figure>
+            <div class="product-card__body">
+              <div>
+                <h3>Dusk Mini</h3>
+                <p>Мини-сумка с ремнем через плечо для вечерних маршрутов и встреч.</p>
+              </div>
+              <div class="product-card__footer">
+                <span class="product-card__price">19 700 ₽</span>
+                <button class="product-card__button" type="button">В корзину</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card tone-milk">
+            <figure class="product-card__media">
+              <span class="product-card__badge">Bestseller</span>
+              <button class="product-card__favorite" type="button" aria-label="Добавить Frame Weekender в избранное">&hearts;</button>
+              <img class="product-card__image product-card__image--weekender" src="assets/frame-weekender.jpg" srcset="assets/frame-weekender-1200.jpg 1200w, assets/frame-weekender.jpg 1254w" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 25vw" alt="Бежевая дорожная сумка Frame Weekender" width="1254" height="1254" loading="lazy" decoding="async">
+            </figure>
+            <div class="product-card__body">
+              <div>
+                <h3>Frame Weekender</h3>
+                <p>Мягкая дорожная сумка на 36 л с отдельным отсеком для обуви.</p>
+              </div>
+              <div class="product-card__footer">
+                <span class="product-card__price">39 900 ₽</span>
+                <button class="product-card__button" type="button">В корзину</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card tone-steel">
+            <figure class="product-card__media">
+              <span class="product-card__badge">-15%</span>
+              <button class="product-card__favorite" type="button" aria-label="Добавить Core Sleeve 14 в избранное">&hearts;</button>
+              <img class="product-card__image product-card__image--sleeve" src="assets/core-sleeve-14.jpg" srcset="assets/core-sleeve-14-1200.jpg 1200w, assets/core-sleeve-14.jpg 1254w" sizes="(max-width: 640px) 100vw, (max-width: 1080px) 50vw, 25vw" alt="Серый чехол для ноутбука Core Sleeve 14" width="1254" height="1254" loading="lazy" decoding="async">
+            </figure>
+            <div class="product-card__body">
+              <div>
+                <h3>Core Sleeve 14</h3>
+                <p>Тонкий чехол для ноутбука с фактурной внешней панелью и клапаном.</p>
+              </div>
+              <div class="product-card__footer">
+                <span class="product-card__price">12 900 ₽</span>
+                <button class="product-card__button" type="button">В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
